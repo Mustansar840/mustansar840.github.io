@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/user-profile-reference.jpg" alt="Mustansar profile photo" width="160">
+<img src="images/passport-photo-final.jpg" alt="Mustansar profile photo" width="160">
 
 # Mustansar — Portfolio
 
@@ -56,7 +56,7 @@ This site is deliberately honest: responsibilities and real projects, no inflate
 ## 🗂️ What's in this repo
 
 - `index.html` — the complete portfolio page (HTML + inline CSS, no build step)
-- `images/user-profile-reference.jpg` — profile photo used on the site
+- `images/passport-photo-final.jpg` — profile photo used on the site
 
 ## 📫 Contact
 
